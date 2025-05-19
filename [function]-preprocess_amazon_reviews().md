@@ -1,5 +1,3 @@
-# Technical Documentation - Main Preprocessing Pipeline
-
 ## Function: `preprocess_amazon_reviews()`
 
 ### Purpose
